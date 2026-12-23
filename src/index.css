@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+html{
+  scroll-behavior: smooth;
+}
+body {
+  background-color: #080B16;
+  color: #F1F5F9;
+  font-family: Arial, sans-serif;
+}
+@keyframes scan {
+  0% {
+    top: 0%;
+    opacity: 0;
+  }
+
+  10% {
+    opacity: 1;
+  }
+
+  90% {
+    opacity: 1;
+  }
+
+  100% {
+    top: 100%;
+    opacity: 0;
+  }
+}
